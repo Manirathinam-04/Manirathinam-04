@@ -43,6 +43,18 @@ Flutter developer who enjoys clean UI, reusable components, and reliable app flo
 
 More on the [portfolio site](https://manirathinam.me).
 
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manirathinam-04/Manirathinam-04/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manirathinam-04/Manirathinam-04/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Manirathinam-04/Manirathinam-04/output/github-snake.svg" />
+</picture>
+
+</div>
+
 ## Let's talk
 
 Got a project, a role, or an interview to schedule? Use the form on [manirathinam.me](https://manirathinam.me) or write to [manirathinam.r04@gmail.com](mailto:manirathinam.r04@gmail.com).
